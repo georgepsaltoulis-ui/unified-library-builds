@@ -1,0 +1,9 @@
+{
+  "name": "r2modman",
+  "engine_api": 1,
+  "repo": "ebkr/r2modmanPlus",
+  "version": "3.2.22",
+  "commit": "b2b4cbde5829e6d4319e333293aef65c7537a4ec",
+  "licence": "MIT",
+  "node": "22.22.0"
+}

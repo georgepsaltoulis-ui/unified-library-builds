@@ -1,0 +1,21 @@
+diff --git a/src/r2mm/ecosystem/EcosystemSchema.ts b/src/r2mm/ecosystem/EcosystemSchema.ts
+index e7bcba0..d4ee66a 100644
+--- a/src/r2mm/ecosystem/EcosystemSchema.ts
++++ b/src/r2mm/ecosystem/EcosystemSchema.ts
+@@ -15,6 +15,7 @@ import {updateModLoaderExports} from "../installing/profile_installers/ModLoader
+ import LoggerProvider, {LogSeverity} from "../../providers/ror2/logging/LoggerProvider";
+ import {getAxiosWithTimeouts} from "../../utils/HttpUtils";
+ import {retry} from "../../utils/Common";
++import {withoutUnreadableEntries} from "../../headless/readableGames";
+ 
+ export type VersionedThunderstoreEcosystem = ThunderstoreEcosystem & {
+     version: string;
+@@ -138,7 +139,7 @@ async function fetchLatestSchema(
+ 
+         return {
+             kind: "fetched",
+-            schema: validateSchema(response.data),
++            schema: validateSchema(withoutUnreadableEntries(response.data)),
+             ...(lastModified ? {lastModified} : {}),
+         };
+     } catch (e) {

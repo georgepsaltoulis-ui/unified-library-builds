@@ -1,0 +1,15 @@
+{
+  "name": "unified-library-vortex-engine",
+  "version": "0.1.0",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "description": "Runs Vortex's per-game extensions and its FOMOD installer in Node, without Vortex's app.",
+  "dependencies": {
+    "@nexusmods/fomod-installer-native": "0.13.4",
+    "bluebird": "3.7.2",
+    "esbuild": "0.25.12",
+    "redux-act": "1.8.0",
+    "semver": "7.7.3",
+    "xml2js": "0.6.2"
+  }
+}
